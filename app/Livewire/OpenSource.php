@@ -8,6 +8,9 @@ class OpenSource extends Component
 {
     public function render()
     {
-        return view('livewire.open-source');
+        return view('livewire.open-source')
+            ->layout('components.layouts.app', [
+                'title' => __('opensource.tab_title'),
+            ]);
     }
 }

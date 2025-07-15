@@ -22,6 +22,9 @@ class Projects extends Component
 
     public function render()
     {
-        return view('livewire.projects');
+        return view('livewire.projects')
+            ->layout('components.layouts.app', [
+                'title' => __('projects.tab_title'),
+            ]);
     }
 }

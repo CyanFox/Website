@@ -8,6 +8,9 @@ class Impress extends Component
 {
     public function render()
     {
-        return view('livewire.impress');
+        return view('livewire.impress')
+            ->layout('components.layouts.app', [
+                'title' => __('navigation.impress'),
+            ]);
     }
 }

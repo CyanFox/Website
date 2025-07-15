@@ -7,6 +7,8 @@
     @vite('resources/css/app.css')
     @livewireStyles
 
+    <link rel="icon" href="{{ asset('img/logo.svg') }}" type="image/svg+xml">
+
     <title>{{ $title ?? 'Page Title' }}</title>
 </head>
 <body class="min-h-screen flex flex-col">
